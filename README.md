@@ -11,13 +11,18 @@ Prácticas de primer curso de DAM. Participé en dos proyectos: una aplicación 
 
 ## Proyectos
 
+### App Android
+
+**[Monera](https://github.com/josemarrero3012/Monera)**  
+Estoy desarrollando Monera, una aplicación Android de criptomonedas, para PGL. Registra las compras y ventas del usuario, resume su cartera en el perfil y muestra los precios del mercado con la API de CoinGecko. Hecha con Kotlin, Jetpack Compose, MVVM y Room.
+
 ### Webs realizadas
 
 **[Rumbo Norte](https://github.com/josemarrero3012/RumboNorte)**  
-Web que hice para Iván Guerra Arroyo, reclutador independiente de Rumbo Norte. Presenta su servicio, los destinos de trabajo en Europa y una guía para candidatos. Hecha con React, Node.js y Three.js. [Ver la demo](https://josemarrero3012.github.io/RumboNorte/) · [Web oficial](https://proyectoholanda.com)
+Web que hice para Iván Guerra Arroyo, reclutador independiente de Rumbo Norte. Presenta su servicio, los destinos de trabajo en Europa y una guía para candidatos. Hecha con React, Node.js y Three.js. [Ver la demo](https://josemarrero3012.github.io/RumboNorte/) · [Web oficial](https://rumbonorte.eu/)
 
 **[Aterna Studio](https://github.com/josemarrero3012/AternaStudio)**  
-Estoy mejorando la web de Aterna Studio, un estudio digital. Está hecha con Next.js y TypeScript, en español y en inglés. [Ver la web](https://josemarrero3012.github.io/AternaStudio/)
+Web de Aterna Studio, un estudio digital de webs a medida, SEO, mantenimiento y asistentes con IA. Está hecha con Next.js, React y TypeScript, en español, inglés, neerlandés y alemán. [Ver la demo](https://josemarrero3012.github.io/AternaStudio/) · [Web oficial](https://aternastudio.com)
 
 ### Prototipos
 
