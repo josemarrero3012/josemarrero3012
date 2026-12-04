@@ -24,25 +24,6 @@ Web que hice para Iván Guerra Arroyo, reclutador independiente de Rumbo Norte. 
 **[Aterna Studio](https://github.com/josemarrero3012/AternaStudio)**  
 Web de Aterna Studio, un estudio digital de webs a medida, SEO, mantenimiento y asistentes con IA. Está hecha con Next.js, React y TypeScript, en español, inglés, neerlandés y alemán. [Ver la demo](https://josemarrero3012.github.io/AternaStudio/) · [Web oficial](https://aternastudio.com)
 
-### Prototipos
-
-**[Bolaños — Escayolas y Reformas](https://github.com/josemarrero3012/Bola-os-Escayolas-Y-Pinturas)**  
-Prototipo de web para una empresa de escayola, pladur, pintura y reformas en Las Palmas de Gran Canaria, desarrollado para Aterna Studio. Incluye una portada y maquetas en 3D hechas con Blender y Three.js. Es una propuesta de presentación, pendiente de validación por el negocio. [Ver el prototipo](https://josemarrero3012.github.io/Bola-os-Escayolas-Y-Pinturas/)
-
-**[The Fragrance Bar](https://github.com/josemarrero3012/TheFragrancerBar)**  
-Prototipo de web que hice para Aterna Studio. Es para una perfumería nicho de Triana, con su catálogo y una tienda online de prueba. Hecha con HTML, CSS y JavaScript, sin frameworks. [Ver el prototipo](https://josemarrero3012.github.io/TheFragrancerBar/)
-
-**[Calma Café](https://github.com/josemarrero3012/CalmaCafe)**  
-Otro prototipo para Aterna Studio, esta vez para una cafetería de Maspalomas, con la carta completa en cuatro idiomas y actualizada cada día. Hecha con Astro. [Ver el prototipo](https://josemarrero3012.github.io/CalmaCafe/)
-
-### Proyectos de clase
-
-**[Nexora · Filtros faciales, gestos y voz](https://github.com/josemarrero3012/Nexora---Filtros-faciales)**  
-App de escritorio en C# (WPF, MVVM) hecha en pareja: filtros faciales en tiempo real con OpenCV, control del ratón con gestos de la mano mediante un modelo ONNX y órdenes por voz.
-
-**[2-DAM](https://github.com/josemarrero3012/2-DAM)**  
-Mis apuntes y prácticas de clase.
-
 ## Con qué trabajo
 
 En clase uso sobre todo Kotlin para Android, C# con .NET y Java. Para las webs, HTML, CSS, JavaScript y TypeScript, con Next.js, Astro o Vite según el proyecto. Todo lo llevo con Git, y las demos se publican solas en GitHub Pages con GitHub Actions.
